@@ -1,0 +1,23 @@
+# Foundry build artifacts
+cache/
+out/
+broadcast/
+!/broadcast/.gitkeep
+
+# Environment variables
+.env
+.env.local
+
+# Node modules (if using npm dependencies)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
